@@ -1,49 +1,52 @@
 <div align="center">
 
-# ⚡ TOOLS FREE // LUST DEV ⚡
+# `TOOLS-FREE` // LUST DEV
 
-### `DIGITAL RESOURCE VAULT` · `VFX / CYBER AESTHETIC` · `COMMUNITY SHARES`
+### Ressources numériques · Outils communautaires · Sécurité responsable
 
-**Un espace de découverte de ressources numériques gratuites, conçu par Lust Dev.**
+**Un catalogue indépendant de ressources partagées pour les curieux et les créateurs.**
 
-[![Tools](https://img.shields.io/badge/TOOLS-FREE-9b5cff?style=for-the-badge&logo=github)](https://github.com/LUST-DEV/Tools-Free-)
-[![Vibe](https://img.shields.io/badge/VIBE-CYBER%20%2F%20VFX-00d9ff?style=for-the-badge)](#)
+[![Collection](https://img.shields.io/badge/COLLECTION-FREE-9b5cff?style=for-the-badge)](https://github.com/LUST-DEV/Tools-Free-)
+[![Usage](https://img.shields.io/badge/USAGE-RESPONSIBLE-00d9ff?style=for-the-badge)](#usage-responsable)
+
+`ACCESS: PUBLIC` · `MODE: LEARN / BUILD / VERIFY`
 
 </div>
 
 ---
 
-## `01` — À propos
+## À propos
 
-**TOOLS FREE** rassemble une sélection de ressources et d’outils partagés par **Lust Dev**. Le dépôt comprend une vitrine web au style néon, avec effets visuels animés, lueurs aurora et interface inspirée des terminaux cyberpunk.
+**TOOLS FREE** rassemble des ressources numériques partagées par **Lust Dev**. Le dépôt comprend une vitrine web à thème sombre, avec une interface néon animée et une sélection de liens communautaires.
 
-> `EXPLORE` · `LEARN` · `VERIFY` — La prudence fait partie du toolkit.
+## Ressources
 
-## `02` — Nouveaux liens
-
-| Ressource | Détails | Lien |
+| Ressource | Type | Lien |
 | --- | --- | --- |
-| F-Droid APK | Fichier APK fourni par le mainteneur; source non vérifiée indépendamment | [Télécharger](https://www.mediafire.com/file/shrdt6w5xxprt1j/F-Droid.apk/file) |
-| Image to Link Bot | Archive ZIP du code source, fournie par le mainteneur | [Télécharger](https://www.mediafire.com/file/ahx1f0ih78rnr23/IMAGE+TO+LINK+BOT+SOURCE+CODE.zip/file) |
+| F-Droid APK | Android · fichier fourni par le mainteneur | [Accéder au fichier](https://www.mediafire.com/file/shrdt6w5xxprt1j/F-Droid.apk/file) |
+| Ethical Hacking AI | Ressource éducative · fichier texte/script fourni par le mainteneur | [Accéder au fichier](https://www.mediafire.com/file/3gj17u17s37j09t/ethical-hacking-ai-2.jsx.txt/file) |
+| Image to Link Bot | Code source · archive ZIP fournie par le mainteneur | [Accéder au fichier](https://www.mediafire.com/file/ahx1f0ih78rnr23/IMAGE+TO+LINK+BOT+SOURCE+CODE.zip/file) |
 
-## `03` — Site web
+> **Vérification :** les fichiers externes n’ont pas été ouverts ni audités par ce dépôt. Vérifie leur provenance, leur intégrité, leurs permissions et leur contenu avant installation ou exécution. Le titre d’une ressource ne garantit ni son innocuité ni sa conformité.
 
-La page du projet se trouve dans [`tools/`](tools/). Elle utilise HTML, CSS et JavaScript, avec une palette néon et des animations de fond. Ouvre `tools/index.html` dans un navigateur pour la prévisualiser localement.
+## Site
 
-## `04` — Sécurité et usage
+Les fichiers du site se trouvent dans [`tools/`](tools/). La vitrine est réalisée en HTML, CSS et JavaScript; elle présente un thème sombre, des accents néon et des effets animés. Pour une prévisualisation locale, ouvre `tools/index.html` dans un navigateur.
 
-Les fichiers liés sont hébergés par des services tiers et ne sont **pas vérifiés par ce dépôt**. Avant d’installer un APK ou d’exécuter du code, contrôle sa provenance, son intégrité, ses permissions et sa licence. Utilise toute ressource uniquement avec autorisation, sans perturber des services ni viser d’autres personnes, et dans le respect des lois et conditions applicables.
+## Usage responsable
 
-Le mainteneur ne garantit ni la sécurité ni le fonctionnement des ressources externes. Le téléchargement et l’utilisation se font sous la responsabilité de l’utilisateur.
+Les outils de sécurité ne doivent être utilisés que sur des systèmes que tu possèdes ou pour lesquels tu as une autorisation explicite. N’utilise pas les ressources pour perturber des services, contourner des protections ou viser d’autres personnes. Respecte les lois, les licences et les conditions des plateformes.
 
-## `05` — Hashtags
+Les liens pointent vers des hébergeurs tiers. Le mainteneur ne garantit pas la disponibilité, la sécurité ni le fonctionnement des fichiers; leur utilisation relève de la responsabilité de chacun.
 
-`#ToolsFree` `#LustDev` `#FreeTools` `#VFX` `#CyberAesthetic` `#DigitalTools` `#Android` `#OpenSource`
+## Hashtags
+
+`#ToolsFree` `#LustDev` `#CyberSecurity` `#EthicalHacking` `#FreeTools` `#VFX` `#DigitalTools` `#Android`
 
 ---
 
 <div align="center">
 
-`LUST DEV` · crafted in the digital night
+`LUST DEV` · learn responsibly, build creatively
 
 </div>
