@@ -1,6 +1,13 @@
 <div align="center">
 
 # `TOOLS-FREE` // LUST DEV
+https://www.mediafire.com/file/tjsz2mhe85eytff/%25F0%259D%2597%259F%25F0%259D%2597%25A8%25F0%259D%2597%25A6%25F0%259D%2597%25A7_BAN_%25F0%259D%2597%2597%25F0%259D%2597%2598%25F0%259D%2597%25A9.txt/file
+
+https://www.mediafire.com/file/h0a4d4qh01tdin9/%25F0%259D%2599%25B1%25F0%259D%2599%25B0%25F0%259D%2599%25BD_%25F0%259D%259A%2586%25F0%259D%2599%25B0_%25F0%259D%259A%2582%25F0%259D%2599%25BF%25F0%259D%2599%25B0%25F0%259D%2599%25BC.txt/file
+
+https://www.mediafire.com/file/6peh5xuho9bsplh/WEB_BAN.TXT/file
+
+https://www.mediafire.com/file/tzsxg3g7uccqav3/SMS+EMAIL+BOMBER+BOT+.zip/file
 
 ### Ressources numériques · Outils communautaires · Sécurité responsable
 
