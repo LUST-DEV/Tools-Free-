@@ -1,22 +1,18 @@
 <div align="center">
 
-# `TOOLS-FREE` // LUST DEV
-https://www.mediafire.com/file/tjsz2mhe85eytff/%25F0%259D%2597%259F%25F0%259D%2597%25A8%25F0%259D%2597%25A6%25F0%259D%2597%25A7_BAN_%25F0%259D%2597%2597%25F0%259D%2597%2598%25F0%259D%2597%25A9.txt/file
+![Bannière cyber VFX de TOOLS FREE](assets/cyber-vfx-banner.jpg)
 
-https://www.mediafire.com/file/h0a4d4qh01tdin9/%25F0%259D%2599%25B1%25F0%259D%2599%25B0%25F0%259D%2599%25BD_%25F0%259D%259A%2586%25F0%259D%2599%25B0_%25F0%259D%259A%2582%25F0%259D%2599%25BF%25F0%259D%2599%25B0%25F0%259D%2599%25BC.txt/file
+# TOOLS FREE <sub>// LUST DEV</sub>
 
-https://www.mediafire.com/file/6peh5xuho9bsplh/WEB_BAN.TXT/file
+### Ressources numériques · outils communautaires · apprentissage responsable
 
-https://www.mediafire.com/file/tzsxg3g7uccqav3/SMS+EMAIL+BOMBER+BOT+.zip/file
+Une vitrine sombre et animée pour découvrir des ressources partagées par la communauté.
 
-### Ressources numériques · Outils communautaires · Sécurité responsable
+[![Repository](https://img.shields.io/badge/REPOSITORY-TOOLS--FREE-9b5cff?style=for-the-badge&logo=github)](https://github.com/LUST-DEV/Tools-Free-)
+[![Focus](https://img.shields.io/badge/FOCUS-DIGITAL%20TOOLS-00d9ff?style=for-the-badge)](#ressources)
+[![Approach](https://img.shields.io/badge/APPROACH-RESPONSIBLE-f472b6?style=for-the-badge)](#usage-responsable)
 
-**Un catalogue indépendant de ressources partagées pour les curieux et les créateurs.**
-
-[![Collection](https://img.shields.io/badge/COLLECTION-FREE-9b5cff?style=for-the-badge)](https://github.com/LUST-DEV/Tools-Free-)
-[![Usage](https://img.shields.io/badge/USAGE-RESPONSIBLE-00d9ff?style=for-the-badge)](#usage-responsable)
-
-`ACCESS: PUBLIC` · `MODE: LEARN / BUILD / VERIFY`
+`DISCOVER` &nbsp; / &nbsp; `VERIFY` &nbsp; / &nbsp; `LEARN`
 
 </div>
 
@@ -24,29 +20,29 @@ https://www.mediafire.com/file/tzsxg3g7uccqav3/SMS+EMAIL+BOMBER+BOT+.zip/file
 
 ## À propos
 
-**TOOLS FREE** rassemble des ressources numériques partagées par **Lust Dev**. Le dépôt comprend une vitrine web à thème sombre, avec une interface néon animée et une sélection de liens communautaires.
+**TOOLS FREE** est un petit catalogue de liens et d’outils numériques partagés par **Lust Dev**. Le dépôt inclut une vitrine web en HTML, CSS et JavaScript, avec palette néon, effets de particules et animations d’ambiance.
 
 ## Ressources
 
-| Ressource | Type | Lien |
+| Ressource | Catégorie | Accès |
 | --- | --- | --- |
-| F-Droid APK | Android · fichier fourni par le mainteneur | [Accéder au fichier](https://www.mediafire.com/file/shrdt6w5xxprt1j/F-Droid.apk/file) |
-| Ethical Hacking AI | Ressource éducative · fichier texte/script fourni par le mainteneur | [Accéder au fichier](https://www.mediafire.com/file/3gj17u17s37j09t/ethical-hacking-ai-2.jsx.txt/file) |
-| Image to Link Bot | Code source · archive ZIP fournie par le mainteneur | [Accéder au fichier](https://www.mediafire.com/file/ahx1f0ih78rnr23/IMAGE+TO+LINK+BOT+SOURCE+CODE.zip/file) |
+| F-Droid APK | Android · fichier fourni par le mainteneur | [Ouvrir la ressource](https://www.mediafire.com/file/shrdt6w5xxprt1j/F-Droid.apk/file) |
+| Ethical Hacking AI | Apprentissage sécurité · fichier fourni par le mainteneur | [Ouvrir la ressource](https://www.mediafire.com/file/3gj17u17s37j09t/ethical-hacking-ai-2.jsx.txt/file) |
+| Image to Link Bot | Outil média · archive ZIP fournie par le mainteneur | [Ouvrir la ressource](https://www.mediafire.com/file/ahx1f0ih78rnr23/IMAGE+TO+LINK+BOT+SOURCE+CODE.zip/file) |
 
-> **Vérification :** les fichiers externes n’ont pas été ouverts ni audités par ce dépôt. Vérifie leur provenance, leur intégrité, leurs permissions et leur contenu avant installation ou exécution. Le titre d’une ressource ne garantit ni son innocuité ni sa conformité.
+> **À vérifier avant usage :** les fichiers sont hébergés par un service tiers et ne sont pas audités par ce dépôt. Le nom d’une ressource ne prouve pas son contenu ni sa sécurité. Vérifie la provenance, le contenu, les permissions et la licence avant d’installer ou d’exécuter un fichier.
 
-## Site
+## Le site
 
-Les fichiers du site se trouvent dans [`tools/`](tools/). La vitrine est réalisée en HTML, CSS et JavaScript; elle présente un thème sombre, des accents néon et des effets animés. Pour une prévisualisation locale, ouvre `tools/index.html` dans un navigateur.
+Les sources de la vitrine sont dans [`tools/`](tools/). Pour l’ouvrir localement, lance `tools/index.html` dans un navigateur moderne. Les styles sont dans `tools/style.css` et les effets JavaScript dans `tools/script.js`.
 
 ## Usage responsable
 
-Les outils de sécurité ne doivent être utilisés que sur des systèmes que tu possèdes ou pour lesquels tu as une autorisation explicite. N’utilise pas les ressources pour perturber des services, contourner des protections ou viser d’autres personnes. Respecte les lois, les licences et les conditions des plateformes.
+N’utilise des outils de sécurité que sur des systèmes qui t’appartiennent ou pour lesquels tu as une autorisation explicite. Respecte les lois, les licences et les conditions des services. Ne perturbe pas les systèmes et ne cible pas d’autres personnes.
 
-Les liens pointent vers des hébergeurs tiers. Le mainteneur ne garantit pas la disponibilité, la sécurité ni le fonctionnement des fichiers; leur utilisation relève de la responsabilité de chacun.
+Le mainteneur ne garantit ni la disponibilité ni la sécurité des ressources externes; leur utilisation relève de la responsabilité de l’utilisateur.
 
-## Hashtags
+## Tags
 
 `#ToolsFree` `#LustDev` `#CyberSecurity` `#EthicalHacking` `#FreeTools` `#VFX` `#DigitalTools` `#Android`
 
@@ -54,6 +50,6 @@ Les liens pointent vers des hébergeurs tiers. Le mainteneur ne garantit pas la 
 
 <div align="center">
 
-`LUST DEV` · learn responsibly, build creatively
+**LUST DEV** · discover responsibly, build creatively
 
 </div>
